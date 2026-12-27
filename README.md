@@ -150,9 +150,9 @@ Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YeshuaLaymeCastilla&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF4ECD&text_color=FFFFFF" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=YeshuaLaymeCastilla&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF4ECD&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeshuaLaymeCastilla&layout=compact&langs_count=9&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YeshuaLaymeCastilla&layout=compact&langs_count=9&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
 
 </div>
 
@@ -172,7 +172,7 @@ Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YeshuaLaymeCastilla&bg_color=0D1117&color=00D9FF&line=FF4ECD&point=FFFFFF&area=true&hide_border=true&custom_title=NEON%20DEVELOPMENT%20ACTIVITY" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YeshuaLaymeCastilla&bg_color=0D1117&color=00D9FF&line=FF4ECD&point=FFFFFF&area=true&hide_border=true&custom_title=NEON%20DEVELOPMENT%20ACTIVITY" />
 
 </div>
 
