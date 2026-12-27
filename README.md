@@ -41,7 +41,6 @@ En este espacio comparto proyectos personales, soluciones de software, experimen
 
 ```python
 class Developer:
-
     def __init__(self):
         self.name = "Yeshua Layme Castilla"
         self.role = "Software Developer"
