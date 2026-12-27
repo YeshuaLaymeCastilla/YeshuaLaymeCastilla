@@ -150,7 +150,7 @@ Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=YeshuaLaymeCastilla&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF4ECD&text_color=FFFFFF" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=YeshuaLaymeCastilla&show_icons=true&hide_rank=true&hide=contribs&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF4ECD&text_color=FFFFFF" />
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YeshuaLaymeCastilla&layout=compact&langs_count=9&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
 
