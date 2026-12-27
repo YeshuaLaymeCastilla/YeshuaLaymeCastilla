@@ -40,35 +40,7 @@ Me motiva transformar ideas en soluciones funcionales, desarrollar herramientas 
 En este espacio comparto proyectos personales, soluciones de software, experimentos y avances de mi crecimiento profesional.
 
 ```python
-class Developer:
-    def __init__(self):
-        self.name = "Yeshua Layme Castilla"
-        self.role = "Software Developer"
-        self.education = [
-            "Systems Engineering & Informatics - UTP",
-            "Software Development - TECSUP"
-        ]
-
-        self.specialization = [
-            "Process Automation",
-            "Software Design & Development",
-            "System Integration",
-            "Workflow Optimization"
-        ]
-
-        self.current_focus = [
-            "Python Automation",
-            "Power Automate",
-            "Playwright",
-            "n8n & APIs",
-            "Business Intelligence"
-        ]
-
-    def motto(self):
-        return "Code. Automate. Innovate."
-
-
-me = Developer()
+print("Hello, GitHub!")
 ```
 
 ---
