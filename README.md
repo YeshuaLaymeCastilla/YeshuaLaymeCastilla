@@ -1,28 +1,25 @@
-
-<!-- =====================================================
-     YESHUA LAYME CASTILLA | GITHUB PROFILE README
-     Theme: NEON BEACH 80s / SYNTHWAVE
-====================================================== -->
+<!--
+YESHUA LAYME CASTILLA
+GitHub Profile README
+Theme: Synthwave / Neon Beach
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,25:4B145E,55:C02691,80:FF4D9D,100:00D9FF&height=230&section=header&text=YESHUA%20LAYME&fontSize=58&fontColor=FFFFFF&fontAlignY=37&desc=SOFTWARE%20DEVELOPER%20%7C%20AUTOMATION%20%7C%20SYSTEMS%20ENGINEERING&descSize=14&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,25:4B145E,55:C02691,80:FF4D9D,100:00D9FF&height=230&section=header&text=YESHUA%20LAYME&fontSize=58&fontColor=FFFFFF&fontAlignY=37&desc=DEVELOP%20%7C%20AUTOMATE%20%7C%20INNOVATE&descSize=17&descAlignY=58&animation=fadeIn" />
 
 # 👨‍💻 Yeshua Layme Castilla
 
-### Software Developer | Systems Engineering | Automation
+### Software Developer | Systems Engineering | Automation & Integration
 
 <p>
-  <img src="https://img.shields.io/badge/LOCATION-Peru-00D9FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/FOCUS-Automation-FF4ECD?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MINDSET-Innovation-8A5CFF?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOCATION-Arequipa%2C%20Peru-00D9FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOCUS-Software%20Development-FF4ECD?style=for-the-badge&logo=devdotto&logoColor=white" />
+  <img src="https://img.shields.io/badge/SPECIALTY-Automation-8A5CFF?style=for-the-badge&logo=probot&logoColor=white" />
 </p>
 
-<a href="https://github.com/YeshuaLaymeCastilla">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 <a href="https://www.linkedin.com/in/yeshua-layme-castilla-837a28208/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -31,45 +28,37 @@
 
 ## 🌴 About Me
 
-Soy estudiante de **Ingeniería de Sistemas e Informática en la UTP** y titulado en **Desarrollo de Software por TECSUP**.
+Soy titulado en **Desarrollo de Software por TECSUP** y estudiante de **Ingeniería de Sistemas e Informática en la Universidad Tecnológica del Perú (UTP)**.
 
-Orientado al diseño, desarrollo e implementación de soluciones tecnológicas, con especial interés en la **automatización de procesos, integración de sistemas, desarrollo de software y optimización de flujos de trabajo**.
+Me desempeño en el desarrollo de soluciones tecnológicas orientadas a la automatización de procesos empresariales, integración de sistemas y transformación digital.
 
-Me motiva transformar ideas en soluciones funcionales, desarrollar herramientas que resuelvan problemas reales y explorar nuevas tecnologías que impulsen la eficiencia y la innovación.
+Mi experiencia abarca desde el análisis de requerimientos y diseño de soluciones hasta el desarrollo, despliegue, mantenimiento y soporte de aplicaciones.
 
-En este espacio comparto proyectos personales, soluciones de software, experimentos y avances de mi crecimiento profesional.
+Me apasiona transformar necesidades reales en soluciones tecnológicas funcionales, eficientes y escalables.
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Yeshua Layme Castilla"
-        self.role = "Software Developer"
-        self.education = [
-            "Systems Engineering & Informatics - UTP",
-            "Software Development - TECSUP"
-        ]
+- 🎓 **Education:** TECSUP & UTP.
+- 💻 **Development:** Frontend, Backend & Full Stack.
+- 🤖 **Automation:** RPA, APIs & Business Workflows.
+- 🔗 **Integration:** Enterprise Systems & Data Processing.
+- 🛡️ **Security:** Authentication & Access Management.
+- ☁️ **Infrastructure:** Deployment, Databases & Server Management.
+- 📍 **Based in:** Arequipa, Perú.
 
-        self.specialization = [
-            "Process Automation",
-            "Software Design & Development",
-            "System Integration",
-            "Workflow Optimization"
-        ]
+---
 
-        self.current_focus = [
-            "Python Automation",
-            "Power Automate",
-            "Playwright",
-            "n8n & APIs",
-            "Business Intelligence"
-        ]
+## 💼 Professional Experience
 
-    def motto(self):
-        return "Code. Automate. Innovate."
+Actualmente participo en el desarrollo e implementación de soluciones tecnológicas para entornos empresariales, con enfoque en:
 
-
-me = Developer()
-```
+- Desarrollo de aplicaciones web y móviles.
+- Automatización de procesos operativos y administrativos.
+- Integración de sistemas empresariales mediante APIs.
+- Implementación de sistemas de seguimiento GPS.
+- Procesamiento, normalización y gestión de datos.
+- Desarrollo de plataformas de consulta y reportes.
+- Implementación de autenticación y seguridad de aplicaciones.
+- Despliegue y mantenimiento de servicios en servidores.
+- Soporte tecnológico y mejora continua de aplicaciones.
 
 ---
 
@@ -77,71 +66,105 @@ me = Developer()
 
 ### 💻 Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,mysql,html,css,powershell&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,html,css,powershell&theme=dark" />
 </p>
 
-### 🌐 Software & Web Development
+### 🌐 Frontend & Backend
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,vite,html,css,typescript,java,php&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi&theme=dark" />
+</p>
+
+### 🗄️ Databases & Cloud Services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,vercel&theme=dark" />
 </p>
 
 ### 🤖 Automation & Integration
 
-<p align="left">
+<p>
   <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-### 🛠️ Development Tools
+### ⚙️ Infrastructure & Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker,mysql,postman&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,windows,docker,postman&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Uvicorn-269539?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### 📊 Data & Business Intelligence
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌌 01. FlowMind
+### 🌌 FlowMind
 
 <a href="https://github.com/YeshuaLaymeCastilla/flowmind">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-FlowMind-FF4ECD?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-FlowMind-FF4ECD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-Plataforma inteligente orientada a la automatización de workflows y procesos RPA, diseñada para optimizar tareas y mejorar la eficiencia operativa.
+Plataforma orientada a la automatización de workflows y procesos RPA, diseñada para optimizar tareas repetitivas y mejorar la eficiencia operativa.
 
-**Focus:** Process Automation · RPA · Workflow Management · Python
+**Focus:** Python · RPA · Process Automation · Workflow Management
 
 ---
 
-### 🛍️ 02. KamayApp
+### 🛍️ KamayApp
 
 <a href="https://github.com/YeshuaLaymeCastilla/KamayApp">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-KamayApp-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-KamayApp-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
 </a>
 <a href="https://kamay-app.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-Visit%20App-8A5CFF?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_App-8A5CFF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
-Aplicación tipo kiosco digital para pequeños negocios, que permite explorar productos, gestionar carritos de compra y generar pedidos con pagos mediante códigos QR.
+Aplicación tipo kiosco digital para pequeños negocios, orientada a la exploración de productos, gestión de carritos y generación de pedidos con pagos mediante códigos QR.
 
-**Focus:** React · TypeScript · Capacitor · PWA · IndexedDB
+**Stack:** React · TypeScript · Capacitor · PWA · IndexedDB
 
 ---
 
-### 🔒 03. FieldTrack360
+### 📍 FieldTrack360
 
 <img src="https://img.shields.io/badge/PROJECT-Private-777777?style=for-the-badge&logo=github&logoColor=white" />
 
-Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones tecnológicas y desarrollo de software.
+Solución empresarial web y móvil orientada al seguimiento de operaciones en campo, geolocalización GPS, gestión de recorridos y registro de evidencias.
 
-*El código y los detalles internos no son públicos.*
+**Focus:** GPS Tracking · Mobile Development · Geolocation · Authentication
+
+*Proyecto privado de uso empresarial.*
+
+---
+
+### 📊 Enterprise Data Integration
+
+<img src="https://img.shields.io/badge/PROJECT-Private-777777?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/STATUS-In_Development-8A5CFF?style=for-the-badge" />
+
+Solución orientada a la integración de datos empresariales, automatización de la recepción de información, procesamiento de documentos y generación de consultas y reportes centralizados.
+
+**Focus:** ERP Integration · Data Processing · APIs · Automation · Business Intelligence
+
+*Proyecto privado en desarrollo.*
 
 ---
 
@@ -179,12 +202,13 @@ Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones
 
 ## 🎯 Currently Focused On
 
-- 🤖 Developing automation solutions with Python and Power Automate.
-- 🌐 Building browser automation workflows with Playwright.
-- 🔗 Exploring integrations through APIs and n8n.
-- 📊 Exploring data analytics and Business Intelligence with Power BI.
-- ⚙️ Designing and developing scalable software solutions.
-- 🚀 Building projects that solve real-world problems.
+- 🚀 Building scalable enterprise applications.
+- 🤖 Business Process Automation & RPA.
+- 🔗 ERP, API & Enterprise Systems Integration.
+- 📱 Web & Mobile Application Development.
+- 🛡️ Application Security & Authentication.
+- ⚙️ Server Management & Software Deployment.
+- 📊 Data Engineering & Business Intelligence.
 
 ---
 
@@ -200,13 +224,9 @@ Proyecto de desarrollo privado. Parte de mi experiencia trabajando en soluciones
   <img src="https://img.shields.io/badge/LinkedIn-Yeshua%20Layme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-</div>
-
-<div align="center">
-
 ### 💜 Code. Automate. Innovate.
 
-*Turning ideas into solutions, one commit at a time.*
+*Turning real-world problems into technological solutions.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,35:FF4ECD,70:5B1D82,100:10002B&height=130&section=footer" />
 
